@@ -1,16 +1,18 @@
-## Hi there 👋
+## 🎓 Образование
+Южный федеральный университет, Институт компьютерных технологий и информационной безопасности  
+- **Направление:** Программная инженерия  
+- **Степень:** Бакалавриат  
 
-<!--
-**discovery126/discovery126** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Навыки
+- **Языки:** Java, SQL  
+- **Фреймворки:** Spring Boot, Spring Framework, Spring Data, Spring Security, Spring Validation, Hibernate ORM  
+- **Базы данных:** PostgreSQL  
+- **Инструменты:** Git, Maven, Docker, Docker-compose, Liquibase, Flyway  
+- **Тестирование:** JUnit, Mockito  
+- **API & Messaging:** REST API, Apache Kafka  
+- **Frontend:** React, SCSS  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📞 **Контакты:**  
+- Telegram: [your_programmer1](https://t.me/your_programmer1)
+- Email: [den4ikus03@mail.ru](mailto:den4ikus03@mail.ru)
